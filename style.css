@@ -1,0 +1,225 @@
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+body {
+    background-color: #101622;
+}
+
+header {
+    background-color: #101622;
+    display: flex;
+    align-items: center;
+    justify-content: space-around;
+    flex-wrap: wrap;
+}
+
+header h1 {
+    color: #135bec;
+    font-weight: bold;
+}
+
+header nav a {
+    text-decoration: none;
+    font-size: 1.2rem;
+    font-weight: bold;
+    text-transform: uppercase;
+    padding: 0.8rem;
+    color: #fff;
+    border-radius: 8px;
+    transition: background-color 0.3s;
+}
+
+
+header nav a:hover {
+    background-color: #135bec;
+}
+
+
+.section-about{
+    background-color: #1c222d;
+    width: 90%;
+    max-width: 85%;
+    margin: 0 auto;
+    text-align:center;
+    margin-top: 2.5rem;
+    border-radius: 8px;
+    padding: 3rem;
+
+    transition: box-shadow 0.3s ease ;
+}
+
+.section-about:hover {
+    box-shadow: #fff 10px 5px 10px;
+}
+
+.section-about h2 {
+    font-size: 1.4rem;
+    text-transform: uppercase;
+    color: #135bec;
+    padding-bottom: 1.2rem;
+}
+
+.section-about p {
+    font-size: 1.4rem;
+    color: gray;
+}
+
+.section-project {
+    padding: 3rem;
+    border-radius: 8px;
+    width: 90%;
+    max-width: 85%;
+    margin: 0 auto;
+    background-color: #1c222d;
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    align-items: center;    
+    margin-top: 3rem;
+    transition: box-shadow 0.3s ease ;
+}
+
+.section-project:hover {
+    box-shadow: #fff 10px 5px 10px;
+}
+
+
+.section-project h2 {
+    text-transform: uppercase;
+    margin-bottom: 1.3rem;
+    font-size: 1.4rem;
+    color: #135bec;
+}
+
+.section-project .main-project {
+    display: flex;
+    gap: 3rem;
+    justify-content:center;
+    align-items:center;
+    margin-top: 2rem;
+}
+
+.section-project .main-project .project{
+    padding: 2rem;
+    border-radius: 9px;
+    background-color: #101d37;
+}
+
+.project h3 {
+    color: #fff;
+    margin-bottom: 1.2rem;
+}
+
+
+.project p {
+    font-size: 1.2rem;
+    color: gray;
+    margin-bottom: 1.2rem;
+}
+
+
+.project img {
+    max-width: 90%;
+    transition: scale 0.3s;
+    transition: box-shadow 0.3s;
+}
+
+.project img:hover{
+    scale: 1.1;
+    box-shadow: #fff 10px 5px 10px;
+}
+
+
+footer {
+    padding: 3rem;
+}
+
+footer h2 {
+    text-align: center;
+    color: #fff;
+    text-transform: uppercase;
+    margin-bottom: 1.5rem;
+}
+
+.div-footer-main {
+    display:flex;
+    justify-content: space-around;
+}
+
+.div-footer-main a {
+    text-decoration: none;
+    font-size: 1.6rem;
+    color: #135bec;
+    transition: color 0.3s;
+}
+
+.div-footer-main a:hover {
+    color: #fff;
+}
+
+/* Responsividade */ 
+@media (max-width: 720px) {
+    header {
+        display: flex;
+    }
+
+    nav {
+        display: flex;
+        flex-direction: column;
+        align-items: center;
+        justify-content: center;
+    }
+
+
+    .section-about {
+        display: flex;
+        flex: 1;
+        flex-direction: column;
+        justify-content: center;
+    }
+
+    .section-about h2, p {
+        font-size: 1.4 rem;
+    }
+
+    .main-project {
+        display: flex;
+        flex-direction: column;
+    }
+}
+
+
+
+@media (max-width: 900px) {
+    header {
+        display: flex;
+        flex-direction: column;
+    }
+
+    nav {
+        display: flex;
+        flex-direction: column;
+
+    }
+
+
+    .section-about {
+        display: flex;
+        flex: 1;
+        flex-direction: column;
+        justify-content: center;
+    }
+
+    .section-about h2, p {
+        font-size: 1.4 rem;
+    }
+
+    .main-project {
+        display: flex;
+        flex-direction: column;
+    }
+}
+
